@@ -1,15 +1,17 @@
 {
   "expo": {
-    "name": "equipment-rental-app",
+    "name": "rental-app",
     "slug": "equipment-rental-app",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "orientation": "default",
+    "icon": "./assets/splash-icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.umarhon.equipmentrental",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -19,6 +21,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0e194ba9-8da6-40cd-bfa8-9280086807fb"
+      }
+    },
+    "owner": "umarhon20"
   }
 }
